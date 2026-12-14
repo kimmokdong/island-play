@@ -1,4 +1,4 @@
-import{s as e}from"./sky-971sUhhq.js";import{Er as t,Et as n,O as r,Qn as i,Rn as a,Tr as o,V as s,Wt as c,dt as l,gr as u,u as d,v as f,zn as p}from"./three.core-BDQyDQbO.js";import{t as m}from"./three.module-DfFrjeIo.js";import{N as h,i as g,s as _}from"./terrain-GASA5vir.js";import{t as v}from"./camera-DonbSokU.js";var y=`
+import{s as e}from"./sky-BHKz2Iyx.js";import{Er as t,Et as n,O as r,Qn as i,Rn as a,Tr as o,V as s,Wt as c,dt as l,gr as u,u as d,v as f,zn as p}from"./three.core-BDQyDQbO.js";import{t as m}from"./three.module-DfFrjeIo.js";import{N as h,i as g,s as _}from"./terrain-BB0CLuB-.js";import{t as v}from"./camera-DonbSokU.js";var y=`
   float waterHash(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
   float waterNoise(vec2 p) {
     vec2 i = floor(p), f = fract(p);
